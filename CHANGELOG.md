@@ -5,6 +5,57 @@ job puts its section on the GitHub release (see "Release notes" in
 `CLAUDE.md`). Versions 0.4.3 and earlier were published from a different
 repository; their notes are kept below as they were written.
 
+## v0.10.0
+
+ENCORE. Basement Studio now uses ENCORE. VST v0.9.0 and ENCORE. Audio
+Processing v5.0.0. Mastering sounds different: ENCORE. Master's styles are
+refitted. Your songs open as before, but listen again to anything you master.
+
+### What's changed
+- **Mastering:** Balanced, Heavy, Bright and Warm are refitted, with less glue
+  and new tone values. This is the same in the ENCORE. Master plugin on a
+  track and in **Master it** when you export.
+- **Mastering:** after ENCORE. Master listens to your song, it moves each band
+  toward the style's tone by that band's own share of the difference (none in
+  the lows, the most in the air band), by 9 dB at most.
+- The other ENCORE. plugins (Vox, Verb, Equalize, Strum) sound exactly as
+  before.
+
+### Downloads
+- **Windows** (10 and 11, 64-bit):
+  `ENCORE-Basement-Studio-0.10.0-windows-setup.exe`, the installer (Start menu,
+  desktop shortcut, opens .encore songs, and it can also install ENCORE. VST
+  v0.9.0 for your other DAWs). Or `ENCORE-Basement-Studio-0.10.0-windows-x64.zip`
+  to run it from any folder without installing. If SmartScreen warns you, click
+  **More info**, then **Run anyway**.
+- **Mac** (Apple Silicon and Intel, macOS 11 or newer):
+  `ENCORE-Basement-Studio-0.10.0-macos.dmg`. Open it and drag
+  `ENCORE Basement Studio` to Applications. It isn't signed by Apple yet: the
+  first time, macOS says it was "Not Opened". Click **Done**, go to
+  **System Settings > Privacy & Security**, click **Open Anyway**, then open
+  the app again and click **Open Anyway**. For the ENCORE. plugins in your other
+  music apps, open `ENCORE-VST-0.9.0-macos.pkg` from the same disk image (the
+  same steps the first time).
+- **Linux and Raspberry Pi** (64-bit Raspberry Pi OS Bookworm or newer,
+  Debian 12 or newer, Ubuntu 22.04 or newer):
+  `encore-basement-studio_0.10.0_amd64.deb` and
+  `ENCORE-Basement-Studio-0.10.0-x86_64.AppImage` for PCs,
+  `encore-basement-studio_0.10.0_arm64.deb` and
+  `ENCORE-Basement-Studio-0.10.0-aarch64.AppImage` for Raspberry Pi 4 and 5.
+  Install the .deb with `sudo apt install ./<file>.deb`, or make the AppImage
+  runnable (`chmod +x`) and start it. For the ENCORE. plugins in your other
+  music apps, get ENCORE. VST v0.9.0's Linux download from the encore-vst
+  releases.
+
+Each file has a `.sha256` next to it, to check the download.
+
+### Built on
+ENCORE. VST v0.9.0 (which brings ENCORE. Audio Processing v5.0.0 and JUCE
+9.0.5), and Tracktion Engine at commit `a5e4499` (no Tracktion Engine release
+supports JUCE 9).
+
+Questions or problems: support@encoremusic.studio
+
 ## v0.9.0
 
 ENCORE. Basement Studio now uses ENCORE. VST v0.8.1 and ENCORE. Audio
